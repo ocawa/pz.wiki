@@ -1,3 +1,5 @@
+Look at the Gaant sheet here https://goo.gl/1nijlA
+
 Software
 Front end / User interface, two versions from Oscar and Alvin	4/18/16
 Local logic, storage within the phone	5/2/16
